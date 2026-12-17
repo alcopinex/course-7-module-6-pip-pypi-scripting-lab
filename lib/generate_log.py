@@ -1,10 +1,10 @@
 from datetime import datetime
 
-import requests
-
 
 # Get a post from a public website
 def fetch_data():
+    import requests  # imported here so the tests do not need it
+
     url = "https://jsonplaceholder.typicode.com/posts/1"
 
     try:
